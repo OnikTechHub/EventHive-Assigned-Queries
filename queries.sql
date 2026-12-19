@@ -32,3 +32,20 @@ WHERE NOT EXISTS (
     WHERE b.event_id = e.id
 )
 ORDER BY e.id ASC;
+
+
+
+
+
+-- Query 3
+-- Available tech events starting on or after 2027-02-01 09:00:00+06 (Dhaka).
+SELECT
+    e.id AS event_id,
+    e.title AS title,
+    e.available_seats AS available_seats,
+    e.price AS price
+FROM events e
+WHERE e.category = 'tech'
+  AND e.available_seats > 0
+  AND e.date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
+ORDER BY e.date ASC, e.id ASC;
