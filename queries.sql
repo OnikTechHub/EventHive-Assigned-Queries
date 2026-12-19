@@ -49,3 +49,21 @@ WHERE e.category = 'tech'
   AND e.available_seats > 0
   AND e.date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
 ORDER BY e.date ASC, e.id ASC;
+
+
+
+
+-- Query 4
+-- Events with more than two confirmed bookings: booking count, tickets sold, and revenue.
+SELECT
+    e.id AS event_id,
+    e.title AS title,
+    COUNT(b.id) AS confirmed_bookings,
+    SUM(b.tickets_booked) AS tickets_sold,
+    SUM(b.total_price) AS revenue
+FROM events e
+JOIN bookings b ON b.event_id = e.id
+WHERE b.status = 'confirmed'
+GROUP BY e.id, e.title
+HAVING COUNT(b.id) > 2
+ORDER BY revenue DESC, e.id ASC;
