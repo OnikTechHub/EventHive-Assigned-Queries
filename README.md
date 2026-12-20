@@ -69,7 +69,7 @@ The schema covers three core tables: `users`, `events`, and `bookings`. It suppo
 
 ## ERD
 
-- **Public ERD Link**: [TBD — add public ERD link](https://example.com/eventhive-erd)
+- **Public ERD Link**: [EventHive ERD (Google Drive)](https://drive.google.com/file/d/1uQm4gJzVoF3Zr6ug-vCzGGjX3MTc0BGL/view?usp=sharing)
 
 ## `queries.sql` Summary
 
@@ -82,4 +82,4 @@ All reporting queries live in [`queries.sql`](./queries.sql) and target PostgreS
 
 ## Viva Video
 
-- **Public Video Link (Unlisted YouTube / Google Drive)**: [TBD — add public viva video link](https://example.com/eventhive-viva)
+- **Public Video Link (Unlisted YouTube / Google Drive)**: [EventHive Viva Video (Google Drive)](https://drive.google.com/file/d/1S5sZ1HYh7YfoYdUGxhEN6oWXpjzd2GaL/view?usp=sharing)
